@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="16" passed="16" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2024-04-19T14:11:50 IST" name="Suite" finished-at="2024-04-19T14:13:18 IST" duration-ms="88530">
+    <groups>
+      <group name="cucumber">
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:Testrunner.testrunner@2034b64c]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+      </group> <!-- cucumber -->
+    </groups>
+    <test started-at="2024-04-19T14:11:50 IST" name="Test" finished-at="2024-04-19T14:13:18 IST" duration-ms="88530">
+      <class name="Testrunner.testrunner">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:Testrunner.testrunner@2034b64c]" started-at="2024-04-19T14:11:50 IST" name="setUpClass" finished-at="2024-04-19T14:12:01 IST" duration-ms="10722" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@6df87ffd]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:Testrunner.testrunner@2034b64c]" started-at="2024-04-19T14:12:01 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2024-04-19T14:12:08 IST" duration-ms="6614" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Trying to handle popups in make my trip page"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["To Book a onewaytrip in cab from delhi to manali"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:Testrunner.testrunner@2034b64c]" started-at="2024-04-19T14:12:08 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2024-04-19T14:12:51 IST" duration-ms="42715" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["book a cab"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["To book a one way cab trip from delhi to manali"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:Testrunner.testrunner@2034b64c]" started-at="2024-04-19T14:12:51 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2024-04-19T14:12:55 IST" duration-ms="3717" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Fetch lowest SUV price"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["To Get the Suv car prices and fetch lowest one"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:Testrunner.testrunner@2034b64c]" started-at="2024-04-19T14:12:55 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2024-04-19T14:13:05 IST" duration-ms="10771" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["To give invalid input to giftcard and fetch error message"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["To capture the error message displayed if incorrect data is provided in gift card"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:Testrunner.testrunner@2034b64c]" started-at="2024-04-19T14:13:06 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2024-04-19T14:13:14 IST" duration-ms="8832" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["To fetch Adult persons list in hotel booking"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["To fetch the list of values in Adult list in hotel booking"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:Testrunner.testrunner@2034b64c]" started-at="2024-04-19T14:13:15 IST" name="tearDownClass" finished-at="2024-04-19T14:13:18 IST" duration-ms="3819" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- Testrunner.testrunner -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+  <suite started-at="2024-04-19T14:13:20 IST" name="Suite (0)" finished-at="2024-04-19T14:14:35 IST" duration-ms="75142">
+    <groups>
+    </groups>
+    <test started-at="2024-04-19T14:13:20 IST" name="Test" finished-at="2024-04-19T14:14:35 IST" duration-ms="75142">
+      <class name="Testng_testcases.DetailsForCabSelection">
+        <test-method signature="clickCabs()[pri:0, instance:Testng_testcases.DetailsForCabSelection@28dcca0c]" started-at="2024-04-19T14:13:34 IST" name="clickCabs" finished-at="2024-04-19T14:13:34 IST" duration-ms="145" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickCabs -->
+        <test-method signature="placeSelect()[pri:1, instance:Testng_testcases.DetailsForCabSelection@28dcca0c]" started-at="2024-04-19T14:13:35 IST" name="placeSelect" finished-at="2024-04-19T14:14:01 IST" depends-on-methods="Testng_testcases.DetailsForCabSelection.clickCabs" duration-ms="26302" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- placeSelect -->
+        <test-method signature="dataselect()[pri:2, instance:Testng_testcases.DetailsForCabSelection@28dcca0c]" started-at="2024-04-19T14:14:01 IST" name="dataselect" finished-at="2024-04-19T14:14:11 IST" depends-on-methods="Testng_testcases.DetailsForCabSelection.placeSelect" duration-ms="10176" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dataselect -->
+      </class> <!-- Testng_testcases.DetailsForCabSelection -->
+      <class name="Testng_testcases.Hotel_Adult_List">
+        <test-method signature="clickHotels()[pri:0, instance:Testng_testcases.Hotel_Adult_List@4c163e3]" started-at="2024-04-19T14:14:24 IST" name="clickHotels" finished-at="2024-04-19T14:14:29 IST" duration-ms="4852" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickHotels -->
+        <test-method signature="ListAdult()[pri:1, instance:Testng_testcases.Hotel_Adult_List@4c163e3]" started-at="2024-04-19T14:14:30 IST" name="ListAdult" finished-at="2024-04-19T14:14:31 IST" duration-ms="1890" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ListAdult -->
+      </class> <!-- Testng_testcases.Hotel_Adult_List -->
+      <class name="Testng_testcases.SuvPriceLow">
+        <test-method signature="selectSuv()[pri:1, instance:Testng_testcases.SuvPriceLow@45d84a20]" started-at="2024-04-19T14:14:11 IST" name="selectSuv" finished-at="2024-04-19T14:14:12 IST" duration-ms="136" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- selectSuv -->
+        <test-method signature="SuvPricesLow()[pri:2, instance:Testng_testcases.SuvPriceLow@45d84a20]" started-at="2024-04-19T14:14:12 IST" name="SuvPricesLow" finished-at="2024-04-19T14:14:14 IST" depends-on-methods="Testng_testcases.SuvPriceLow.selectSuv" duration-ms="2225" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SuvPricesLow -->
+      </class> <!-- Testng_testcases.SuvPriceLow -->
+      <class name="Testng_testcases.GiftCards">
+        <test-method signature="selectGifts()[pri:1, instance:Testng_testcases.GiftCards@52f27fbd]" started-at="2024-04-19T14:14:14 IST" name="selectGifts" finished-at="2024-04-19T14:14:16 IST" duration-ms="2249" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- selectGifts -->
+        <test-method signature="cardSelect()[pri:2, instance:Testng_testcases.GiftCards@52f27fbd]" started-at="2024-04-19T14:14:17 IST" name="cardSelect" finished-at="2024-04-19T14:14:21 IST" depends-on-methods="Testng_testcases.GiftCards.selectGifts" duration-ms="4800" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cardSelect -->
+        <test-method signature="filldetail()[pri:3, instance:Testng_testcases.GiftCards@52f27fbd]" started-at="2024-04-19T14:14:22 IST" name="filldetail" finished-at="2024-04-19T14:14:24 IST" depends-on-methods="Testng_testcases.GiftCards.cardSelect, Testng_testcases.GiftCards.selectGifts" duration-ms="2720" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- filldetail -->
+      </class> <!-- Testng_testcases.GiftCards -->
+      <class name="Testng_testcases.baseTest">
+        <test-method is-config="true" signature="beforeSuite()[pri:0, instance:Testng_testcases.baseTest@304bb45b]" started-at="2024-04-19T14:13:20 IST" name="beforeSuite" finished-at="2024-04-19T14:13:28 IST" duration-ms="8349" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeSuite -->
+        <test-method signature="closepopup()[pri:0, instance:Testng_testcases.baseTest@304bb45b]" started-at="2024-04-19T14:13:28 IST" name="closepopup" finished-at="2024-04-19T14:13:34 IST" duration-ms="5769" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closepopup -->
+        <test-method is-config="true" signature="afterSuite()[pri:0, instance:Testng_testcases.baseTest@304bb45b]" started-at="2024-04-19T14:14:32 IST" name="afterSuite" finished-at="2024-04-19T14:14:35 IST" duration-ms="3289" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterSuite -->
+      </class> <!-- Testng_testcases.baseTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite (0) -->
+</testng-results>
